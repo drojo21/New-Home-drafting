@@ -122,7 +122,9 @@
       return;
     }
     try {
-      const res = await fetch(action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+      const local = location.protocol === 'file:';
+      if (local) throw new Error('local');
+      const res = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(form)).toString() });
       if (!res.ok) throw new Error();
       status.className = 'form-status ok';
       status.textContent = 'Thanks! We’ll be in touch within one business day.';
