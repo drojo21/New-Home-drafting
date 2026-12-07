@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Home Drafting | Custom Home, Casita &amp; Addition Plans</title>
+  <meta name="description" content="New Home Drafting creates custom home plans, casitas and ADUs, additions and remodel drawings — permit-ready plans that turn your vision into a buildable home." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="#top" class="logo" aria-label="New Home Drafting home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M4 15 16 5l12 10v12H4z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M13 27v-7h6v7" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+        </span>
+        <span>New Home <em>Drafting</em></span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav" class="nav">
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#work">Our Work</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="btn btn-sm">Start Your Project</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ HERO (VIDEO) ============
+       To add your video: place it at assets/video/hero.mp4 (and optionally hero.webm).
+       Optional still image shown while loading: assets/video/hero-poster.jpg -->
+  <section class="hero">
+    <div class="hero-media">
+      <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/video/hero-poster.jpg">
+        <source src="assets/video/hero.webm" type="video/webm" />
+        <source src="assets/video/hero.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-fallback" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+    </div>
+
+    <div class="container hero-content">
+      <p class="eyebrow">Residential Design &amp; Drafting</p>
+      <h1>Plans for the home you&rsquo;ve been <span class="accent">picturing.</span></h1>
+      <p class="hero-lead">Custom homes, casitas, additions and remodels &mdash; drawn with care and delivered permit-ready, so you can build with confidence.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-lg">Get a Free Quote</a>
+        <a href="#work" class="btn btn-ghost btn-lg">See Our Work</a>
+      </div>
+    </div>
+
+    <button class="video-toggle" aria-label="Pause background video" hidden>
+      <svg class="icon-pause" viewBox="0 0 24 24"><path d="M7 5h3v14H7zM14 5h3v14h-3z"/></svg>
+      <svg class="icon-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+    </button>
+    <a href="#services" class="scroll-cue" aria-label="Scroll to services"><span></span></a>
+  </section>
+
+  <!-- ============ TRUST BAR ============ -->
+  <section class="trust">
+    <div class="container trust-grid">
+      <div><strong data-count="250">0</strong><span>+ Plans Delivered</span></div>
+      <div><strong data-count="15">0</strong><span>+ Years Experience</span></div>
+      <div><strong data-count="98">0</strong><span>% Permit Approval</span></div>
+      <div><strong data-count="3">0</strong><span>Week Avg. Turnaround</span></div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">What We Do</p>
+        <h2>Drafting services for every stage of home</h2>
+        <p>Whether you&rsquo;re building from the ground up or reimagining the space you already love, we create clear, accurate drawings that builders and permit offices understand.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-icon"><svg viewBox="0 0 48 48"><path d="M6 22 24 8l18 14v20H6z"/><path d="M19 42V30h10v12"/></svg></div>
+          <h3>Custom Home Plans</h3>
+          <p>Full construction sets for new homes, designed around how you live &mdash; floor plans, elevations, sections and details.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon"><svg viewBox="0 0 48 48"><path d="M10 24 22 15l12 9v16H10z"/><path d="M30 18h8v22h-4"/><path d="M19 40v-8h6v8"/></svg></div>
+          <h3>Casitas &amp; ADUs</h3>
+          <p>Guest houses, in-law suites and accessory dwelling units that add space, flexibility and value to your property.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon"><svg viewBox="0 0 48 48"><path d="M6 40V20l12-10 12 10v20z"/><path d="M30 26h12v14H30" stroke-dasharray="3 3"/></svg></div>
+          <h3>Home Additions</h3>
+          <p>Primary suites, second stories, garages and more &mdash; designed to blend seamlessly with your existing home.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon"><svg viewBox="0 0 48 48"><path d="M8 40h32M12 40V16h24v24"/><path d="M18 24h12M18 30h12"/><path d="m30 8 6 6-14 14h-6v-6z"/></svg></div>
+          <h3>Remodels &amp; Renovations</h3>
+          <p>Kitchens, open-concept conversions and whole-home refreshes with accurate as-built and proposed drawings.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon"><svg viewBox="0 0 48 48"><rect x="10" y="6" width="28" height="36" rx="2"/><path d="M16 16h16M16 22h16M16 28h10"/><path d="m26 34 4 4 8-8"/></svg></div>
+          <h3>Permit-Ready Drawings</h3>
+          <p>Plans prepared to meet local code requirements, with support through plan review and corrections.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon"><svg viewBox="0 0 48 48"><path d="M6 36 24 26l18 10L24 46z"/><path d="M6 36V16L24 6l18 10v20"/><path d="M24 26V6"/></svg></div>
+          <h3>3D Renderings</h3>
+          <p>See your home before it&rsquo;s built with realistic 3D views that make design decisions easy.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section class="section section-alt" id="process">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">How It Works</p>
+        <h2>A simple path from idea to permit</h2>
+      </div>
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step-num">01</span>
+          <h3>Consultation</h3>
+          <p>We talk through your goals, lot, budget and must-haves. Bring sketches, photos, Pinterest boards &mdash; anything that inspires you.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">02</span>
+          <h3>Concept Design</h3>
+          <p>We develop preliminary floor plans and elevations, then refine them together until the layout feels just right.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">03</span>
+          <h3>Construction Drawings</h3>
+          <p>Your approved design becomes a detailed, code-compliant plan set ready for engineers, builders and the permit office.</p>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">04</span>
+          <h3>Permit &amp; Build</h3>
+          <p>We help address plan-review comments and stay available to your builder so construction goes smoothly.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ PORTFOLIO ============ -->
+  <section class="section" id="work">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Our Work</p>
+        <h2>Past projects</h2>
+        <p>A selection of homes, casitas and additions we&rsquo;ve had the pleasure of drawing.</p>
+      </div>
+
+      <div class="filters" role="tablist" aria-label="Filter projects">
+        <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="filter" data-filter="custom" role="tab" aria-selected="false">Custom Homes</button>
+        <button class="filter" data-filter="casita" role="tab" aria-selected="false">Casitas &amp; ADUs</button>
+        <button class="filter" data-filter="addition" role="tab" aria-selected="false">Additions &amp; Remodels</button>
+      </div>
+
+      <!-- To add a project: copy a <figure> block, set data-category, and swap the image. -->
+      <div class="gallery">
+        <figure class="project" data-category="custom">
+          <button class="project-btn" aria-label="View Modern Farmhouse">
+            <img src="assets/portfolio/modern-farmhouse.svg" alt="Modern farmhouse front elevation" loading="lazy" />
+          </button>
+          <figcaption><span class="tag">Custom Home</span><h3>Modern Farmhouse</h3><p>2,850 sq ft &middot; 4 bed &middot; 3.5 bath</p></figcaption>
+        </figure>
+        <figure class="project" data-category="casita">
+          <button class="project-btn" aria-label="View Desert Casita">
+            <img src="assets/portfolio/desert-casita.svg" alt="Desert casita floor plan" loading="lazy" />
+          </button>
+          <figcaption><span class="tag">Casita / ADU</span><h3>Desert Casita</h3><p>640 sq ft &middot; 1 bed &middot; 1 bath</p></figcaption>
+        </figure>
+        <figure class="project" data-category="custom">
+          <button class="project-btn" aria-label="View Contemporary Residence">
+            <img src="assets/portfolio/contemporary.svg" alt="Contemporary residence elevation" loading="lazy" />
+          </button>
+          <figcaption><span class="tag">Custom Home</span><h3>Contemporary Residence</h3><p>3,400 sq ft &middot; 4 bed &middot; 4 bath</p></figcaption>
+        </figure>
+        <figure class="project" data-category="custom">
+          <button class="project-btn" aria-label="View Family Home">
+            <img src="assets/portfolio/family-home.svg" alt="Single-story family home floor plan" loading="lazy" />
+          </button>
+          <figcaption><span class="tag">Custom Home</span><h3>Single-Story Family Home</h3><p>2,200 sq ft &middot; 3 bed &middot; 2 bath</p></figcaption>
+        </figure>
+        <figure class="project" data-category="addition">
+          <button class="project-btn" aria-label="View Primary Suite Addition">
+            <img src="assets/portfolio/addition.svg" alt="Primary suite addition plan" loading="lazy" />
+          </button>
+          <figcaption><span class="tag">Addition</span><h3>Primary Suite Addition</h3><p>520 sq ft addition</p></figcaption>
+        </figure>
+        <figure class="project" data-category="addition">
+          <button class="project-btn" aria-label="View Ranch Remodel">
+            <img src="assets/portfolio/hip-ranch.svg" alt="Ranch home remodel elevation" loading="lazy" />
+          </button>
+          <figcaption><span class="tag">Remodel</span><h3>Ranch Remodel</h3><p>Whole-home renovation</p></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section section-dark" id="about">
+    <div class="container about-grid">
+      <div class="about-copy reveal">
+        <p class="eyebrow">Why New Home Drafting</p>
+        <h2>Thoughtful design. Precise drawings. Real people.</h2>
+        <p>We believe drafting a home should feel exciting, not overwhelming. You work directly with your designer from first sketch to final stamp &mdash; no hand-offs, no guesswork.</p>
+        <ul class="checks">
+          <li>Personal, one-on-one design collaboration</li>
+          <li>Fast, reliable turnaround with clear timelines</li>
+          <li>Code-compliant plans that sail through review</li>
+          <li>Transparent, flat-fee pricing &mdash; no surprises</li>
+        </ul>
+        <a href="#contact" class="btn btn-lg">Let&rsquo;s Talk About Your Project</a>
+      </div>
+      <!-- Testimonial placeholder: replace with a real client quote and name. -->
+      <blockquote class="quote reveal">
+        <p>&ldquo;Add a favorite quote from a happy client here &mdash; a sentence or two about what it was like to work with you.&rdquo;</p>
+        <footer>&mdash; Client Name, Project Type</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section" id="faq">
+    <div class="container narrow">
+      <div class="section-head">
+        <p class="eyebrow">Questions</p>
+        <h2>Frequently asked</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>How long does it take to get my plans?</summary>
+          <p>Most projects are completed in about 2&ndash;6 weeks depending on size and how quickly design decisions are made. We&rsquo;ll give you a clear timeline up front.</p>
+        </details>
+        <details>
+          <summary>How much do drafting services cost?</summary>
+          <p>Pricing depends on square footage and project complexity. We offer flat-fee quotes after a free consultation, so you know the cost before we start.</p>
+        </details>
+        <details>
+          <summary>Will my plans be ready for permits?</summary>
+          <p>Yes. Our construction sets are prepared to meet local building code requirements, and we help respond to any plan-review comments.</p>
+        </details>
+        <details>
+          <summary>Can you modify a plan I already have?</summary>
+          <p>Absolutely. We can update stock plans, revise existing drawings, or create as-built plans of your current home as a starting point.</p>
+        </details>
+        <details>
+          <summary>Do I need an engineer too?</summary>
+          <p>Many projects require structural or other engineering. We coordinate with engineers and can recommend trusted partners.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section-alt" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <p class="eyebrow">Get Started</p>
+        <h2>Tell us about your project</h2>
+        <p>Share a few details and we&rsquo;ll get back to you within one business day with next steps and a free quote.</p>
+        <ul class="contact-list">
+          <li><span>Phone</span><a href="tel:+10000000000">(000) 000-0000</a></li>
+          <li><span>Email</span><a href="mailto:hello@newhomedrafting.com">hello@newhomedrafting.com</a></li>
+          <li><span>Hours</span>Mon&ndash;Fri, 8am&ndash;5pm</li>
+        </ul>
+      </div>
+
+      <!-- Form: set the action to your form service (e.g. Formspree, Netlify Forms). -->
+      <form class="contact-form" action="#" method="POST" novalidate>
+        <div class="field-row">
+          <label>Name<input type="text" name="name" required autocomplete="name" /></label>
+          <label>Email<input type="email" name="email" required autocomplete="email" /></label>
+        </div>
+        <div class="field-row">
+          <label>Phone<input type="tel" name="phone" autocomplete="tel" /></label>
+          <label>Project Type
+            <select name="project_type">
+              <option>Custom Home</option>
+              <option>Casita / ADU</option>
+              <option>Addition</option>
+              <option>Remodel</option>
+              <option>Other</option>
+            </select>
+          </label>
+        </div>
+        <label>Approx. Square Footage<input type="text" name="sqft" placeholder="e.g. 2,400" /></label>
+        <label>Tell us about your project<textarea name="message" rows="5" required></textarea></label>
+        <button type="submit" class="btn btn-lg btn-block">Request My Free Quote</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#top" class="logo logo-light"><span>New Home <em>Drafting</em></span></a>
+        <p>Custom home plans, casitas, additions and remodels &mdash; drawn with care.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#work">Our Work</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> New Home Drafting. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" hidden>
+    <button class="lightbox-close" aria-label="Close">&times;</button>
+    <button class="lightbox-nav prev" aria-label="Previous project">&#8249;</button>
+    <figure><img alt="" /><figcaption></figcaption></figure>
+    <button class="lightbox-nav next" aria-label="Next project">&#8250;</button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

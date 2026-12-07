@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Modern Farmhouse — Elevation">
+<defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#e3dccf" stroke-width="1"/></pattern></defs>
+<rect width="800" height="600" fill="#f4efe6"/><rect width="800" height="600" fill="url(#g)"/>
+<g fill="none" stroke="#2f3e36" stroke-width="3" stroke-linecap="square"><line x1="40" y1="480" x2="760" y2="480" stroke-width="2"/><rect x="190.0" y="300" width="420" height="180"/><path d="M170.0 300 L400 170 L630.0 300"/><rect x="230.0" y="340" width="83.33333333333333" height="70" stroke="#c56a3e" stroke-width="2"/><rect x="343.3333333333333" y="340" width="83.33333333333333" height="70" stroke="#c56a3e" stroke-width="2"/><rect x="456.66666666666663" y="340" width="83.33333333333333" height="70" stroke="#c56a3e" stroke-width="2"/><rect x="375.0" y="400" width="50" height="80"/></g>
+<text x="40" y="565" font-family="Georgia,serif" font-size="22" fill="#2f3e36">Modern Farmhouse — Elevation</text>
+<text x="760" y="565" text-anchor="end" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" fill="#c56a3e">PLACEHOLDER — REPLACE WITH PROJECT PHOTO</text>
+</svg>
