@@ -1,0 +1,8 @@
+{
+  "name": "new-home-drafting",
+  "private": true,
+  "description": "New Home Drafting website",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
