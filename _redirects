@@ -1,0 +1,2 @@
+# The studio folder is a separate private app with its own Netlify site. Keep it off this website.
+/studio/*  /index.html  404!
