@@ -27,6 +27,7 @@
       <nav id="nav" class="nav">
         <a href="#services">Services</a>
         <a href="#process">Process</a>
+        <a href="#estimate">Pricing</a>
         <a href="#work">Our Work</a>
         <a href="#about">About</a>
         <a href="#faq">FAQ</a>
@@ -151,6 +152,61 @@
     </div>
   </section>
 
+  <!-- ============ FEE ESTIMATOR ============
+       Prices live in js/estimator.js (ESTIMATOR_CONFIG). -->
+  <section class="section" id="estimate">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Pricing</p>
+        <h2>Get a ballpark price in seconds</h2>
+        <p>Answer a few quick questions to see a typical drafting fee for your project. Your final flat-fee quote comes after a free consultation.</p>
+      </div>
+
+      <div class="estimator">
+        <form class="estimator-form" novalidate>
+          <fieldset class="est-types">
+            <legend>What are you planning?</legend>
+            <label class="est-type"><input type="radio" name="est_type" value="custom" checked /><span>Custom Home</span></label>
+            <label class="est-type"><input type="radio" name="est_type" value="casita" /><span>Casita / ADU</span></label>
+            <label class="est-type"><input type="radio" name="est_type" value="addition" /><span>Addition</span></label>
+            <label class="est-type"><input type="radio" name="est_type" value="remodel" /><span>Remodel</span></label>
+          </fieldset>
+
+          <div class="est-sqft">
+            <label for="est-sqft-num">Approximate square footage</label>
+            <div class="est-sqft-row">
+              <input type="range" id="est-sqft-range" min="100" max="6000" step="50" value="2400" aria-label="Square footage slider" />
+              <input type="number" id="est-sqft-num" inputmode="numeric" min="100" max="10000" step="10" value="2400" />
+            </div>
+            <p class="est-error" role="alert"></p>
+          </div>
+
+          <fieldset class="est-options">
+            <legend>Stories</legend>
+            <label class="est-pill"><input type="radio" name="est_stories" value="1" checked /><span>One</span></label>
+            <label class="est-pill"><input type="radio" name="est_stories" value="2" /><span>Two</span></label>
+          </fieldset>
+
+          <fieldset class="est-extras">
+            <legend>Add-ons</legend>
+            <label class="est-check"><input type="checkbox" name="est_extra" value="renderings" /><span>3D renderings</span></label>
+            <label class="est-check" data-only="addition remodel"><input type="checkbox" name="est_extra" value="asBuilt" /><span>As-built drawings of my existing home</span></label>
+            <label class="est-check"><input type="checkbox" name="est_rush" /><span>Rush delivery</span></label>
+          </fieldset>
+        </form>
+
+        <aside class="estimate-card" aria-live="polite">
+          <p class="estimate-label">Estimated drafting fee</p>
+          <p class="estimate-range">&mdash;</p>
+          <p class="estimate-weeks"></p>
+          <ul class="estimate-lines"></ul>
+          <button type="button" class="btn btn-lg btn-block estimate-cta">Get My Exact Quote</button>
+          <p class="estimate-note">Ballpark only. Engineering, permit fees and site surveys are separate. Your flat-fee quote is confirmed after we review your project.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ PORTFOLIO ============ -->
   <section class="section" id="work">
     <div class="container">
@@ -246,7 +302,7 @@
         </details>
         <details>
           <summary>How much do drafting services cost?</summary>
-          <p>Pricing depends on square footage and project complexity. We offer flat-fee quotes after a free consultation, so you know the cost before we start.</p>
+          <p>Pricing depends on square footage and project complexity. Try our <a href="#estimate">instant estimator</a> for a ballpark, then we&rsquo;ll give you a flat-fee quote after a free consultation, so you know the cost before we start.</p>
         </details>
         <details>
           <summary>Will my plans be ready for permits?</summary>
@@ -281,6 +337,7 @@
       <!-- Form: handled by Netlify Forms (submissions appear in your Netlify dashboard → Forms). -->
       <form class="contact-form" name="contact" action="/" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
         <input type="hidden" name="form-name" value="contact" />
+        <input type="hidden" name="estimate" value="" />
         <p hidden><label>Leave blank<input name="bot-field" /></label></p>
         <div class="field-row">
           <label>Name<input type="text" name="name" required autocomplete="name" /></label>
@@ -316,6 +373,7 @@
       <nav class="footer-nav" aria-label="Footer">
         <a href="#services">Services</a>
         <a href="#process">Process</a>
+        <a href="#estimate">Pricing</a>
         <a href="#work">Our Work</a>
         <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
@@ -334,6 +392,7 @@
     <button class="lightbox-nav next" aria-label="Next project">&#8250;</button>
   </div>
 
+  <script src="js/estimator.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

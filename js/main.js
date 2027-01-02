@@ -101,9 +101,82 @@
     if (e.key === 'ArrowRight') show(current + 1);
   });
 
+  // Fee estimator (pricing lives in js/estimator.js)
+  const estForm = $('.estimator-form');
+  if (estForm && window.NHDEstimator) {
+    const { estimateFee, formatMoney, summarizeEstimate } = window.NHDEstimator;
+    const range = $('#est-sqft-range'), num = $('#est-sqft-num');
+    const card = $('.estimate-card'), err = $('.est-error', estForm);
+    let latest = null;
+
+    const read = () => ({
+      projectType: $('input[name="est_type"]:checked', estForm).value,
+      sqft: num.value,
+      stories: +$('input[name="est_stories"]:checked', estForm).value,
+      extras: $$('input[name="est_extra"]:checked', estForm).filter(i => !i.disabled).map(i => i.value),
+      rush: $('input[name="est_rush"]', estForm).checked,
+    });
+
+    const render = () => {
+      const type = $('input[name="est_type"]:checked', estForm).value;
+      $$('[data-only]', estForm).forEach(l => {
+        const on = l.dataset.only.split(' ').includes(type);
+        l.hidden = !on;
+        $('input', l).disabled = !on;
+      });
+      latest = estimateFee(read());
+      num.classList.toggle('invalid', !latest.ok);
+      err.textContent = latest.ok ? '' : latest.error;
+      card.classList.toggle('is-empty', !latest.ok);
+      if (!latest.ok) {
+        $('.estimate-range', card).textContent = '—';
+        $('.estimate-weeks', card).textContent = '';
+        $('.estimate-lines', card).replaceChildren();
+        return;
+      }
+      $('.estimate-range', card).textContent = `${formatMoney(latest.low)} – ${formatMoney(latest.high)}`;
+      const [w1, w2] = latest.weeks;
+      $('.estimate-weeks', card).textContent = `Typical turnaround: ${w1 === w2 ? w1 : `${w1}–${w2}`} weeks`;
+      $('.estimate-lines', card).replaceChildren(...latest.lines.map(l => {
+        const li = document.createElement('li');
+        const a = document.createElement('span'), b = document.createElement('span');
+        a.textContent = l.label; b.textContent = formatMoney(l.amount);
+        li.append(a, b);
+        return li;
+      }));
+    };
+
+    range.addEventListener('input', () => { num.value = range.value; render(); });
+    num.addEventListener('input', () => {
+      const v = +num.value;
+      if (v >= +range.min && v <= +range.max) range.value = v;
+      render();
+    });
+    estForm.addEventListener('change', render);
+    estForm.addEventListener('submit', e => e.preventDefault());
+    render();
+
+    // Hand the estimate to the quote form
+    const typeOption = { custom: 'Custom Home', casita: 'Casita / ADU', addition: 'Addition', remodel: 'Remodel' };
+    $('.estimate-cta', card).addEventListener('click', () => {
+      if (!latest || !latest.ok) { num.focus(); return; }
+      const cf = $('.contact-form');
+      const summary = summarizeEstimate(latest);
+      cf.elements.project_type.value = typeOption[latest.projectType];
+      cf.elements.sqft.value = latest.sqft.toLocaleString('en-US');
+      cf.elements.estimate.value = summary;
+      const msg = cf.elements.message;
+      const rest = msg.value.replace(/^Online estimate:.*\n*/, '');
+      msg.value = `${summary}\n\n${rest}`;
+      $('#contact').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
+      setTimeout(() => { msg.focus(); msg.setSelectionRange(msg.value.length, msg.value.length); }, reduceMotion ? 0 : 600);
+    });
+  }
+
   // Contact form (front-end validation; connect `action` to a form service to receive emails)
   const form = $('.contact-form');
   const status = $('.form-status');
+  form.addEventListener('reset', () => { if (form.elements.estimate) form.elements.estimate.value = ''; });
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     let ok = true;
